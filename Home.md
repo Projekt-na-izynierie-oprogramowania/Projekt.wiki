@@ -1,7 +1,7 @@
 1. Skład grupy:
-> Aleksander Milczarek
-> Krystian Kowalczyk
-> Adrian Pasik
+- Aleksander Milczarek
+- Krystian Kowalczyk
+- Adrian Pasik
 2. Temat Projektu: //temat
 3. Rodzaj aplikacji: Desktopowa
 4. Języki programowania i użyte technologie: C#
